@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Result Search</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>রেজাল্ট পোর্টাল</h1>
+        <p>আপনার রোল নম্বর দিয়ে ফলাফল সার্চ করুন</p>
+        
+        <div class="search-box">
+            <input type="text" id="rollInput" placeholder="রোল নম্বর লিখুন (যেমন: 2210176124)">
+            <button onclick="searchResult()">সার্চ করুন</button>
+        </div>
+
+        <div id="resultDisplay" class="result-card" style="display: none;">
+            </div>
+        
+        <div id="errorMsg" class="error" style="display: none;">দুঃখিত! এই রোলের কোনো তথ্য পাওয়া যায়নি।</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
